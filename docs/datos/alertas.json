@@ -1,24 +1,24 @@
 {
-  "actualizado": "2026-12-20T13:17:58.456508478-03:00",
+  "actualizado": "2026-12-20T17:11:48.201047665-03:00",
   "alertas": [
     {
       "titulo": "Aviso naranja por tormentas fuertes con lluvias intensas, rafagas y ocasional caida de granizo",
       "descripcion": "Tormentas fuertes con lluvias intensas, rafagas y ocasional caida de granizo",
       "nivel": "naranja",
-      "desde": "2026-12-20T15:59-03:00",
-      "hasta": "2026-12-20T16:59-03:00",
+      "desde": "2026-12-20T19:48-03:00",
+      "hasta": "2026-12-20T20:48-03:00",
       "poligonos": [
-        "-31.80,-58.76 -31.61,-58.85 -31.48,-58.55 -31.76,-58.44 -31.80,-58.76"
+        "-33.61,-65.50 -33.26,-65.50 -33.22,-64.28 -33.65,-64.33 -33.61,-65.50"
       ]
     },
     {
       "titulo": "Aviso naranja por tormentas fuertes con lluvias intensas, rafagas y ocasional caida de granizo",
       "descripcion": "Tormentas fuertes con lluvias intensas, rafagas y ocasional caida de granizo",
       "nivel": "naranja",
-      "desde": "2026-12-20T15:54-03:00",
-      "hasta": "2026-12-20T16:54-03:00",
+      "desde": "2026-12-20T18:19-03:00",
+      "hasta": "2026-12-20T20:19-03:00",
       "poligonos": [
-        "-35.71,-58.00 -35.58,-58.09 -35.24,-57.21 -35.44,-57.07 -35.65,-57.26 -35.71,-58.00"
+        "-37.71,-58.50 -37.34,-58.50 -36.96,-58.51 -36.68,-57.89 -36.98,-57.83 -37.38,-57.87 -37.65,-57.89 -37.71,-58.50"
       ]
     },
     {
